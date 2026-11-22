@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Cursor personalizado apenas em telas maiores que mobile */
+  @media (min-width: 768px) {
+    * {
+      cursor: none !important;
+    }
+
+    a, button, [role="button"], [onclick] {
+      cursor: none !important;
+    }
+  }
+
+  body {
+    @apply bg-black text-white transition-colors duration-300;
+  }
+
+  body.light {
+    @apply bg-white text-black;
+  }
+
+  h1, h2, h3 {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .stars-background {
+    background-image: radial-gradient(2px 2px at 20px 30px, rgba(255, 255, 255, 0.3), rgba(0, 0, 0, 0)),
+                      radial-gradient(2px 2px at 60px 70px, rgba(255, 255, 255, 0.3), rgba(0, 0, 0, 0)),
+                      radial-gradient(2px 2px at 50px 50px, rgba(255, 255, 255, 0.3), rgba(0, 0, 0, 0)),
+                      radial-gradient(2px 2px at 130px 80px, rgba(255, 255, 255, 0.3), rgba(0, 0, 0, 0)),
+                      radial-gradient(2px 2px at 160px 120px, rgba(255, 255, 255, 0.3), rgba(0, 0, 0, 0));
+    background-repeat: repeat;
+    background-size: 200px 200px;
+  }
+}
