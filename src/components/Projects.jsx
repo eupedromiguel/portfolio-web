@@ -11,7 +11,6 @@ const Projects = ({ isDark }) => {
         'Sistema de agendamento médico completo com autenticação, automação de e-mails e gestão de consultas.',
       image: clinicaImg,
       technologies: ['Tailwind CSS', 'Firebase', 'React.js', 'Node.js', 'Vite', 'GCP', 'Nodemailer'],
-      githubUrl: 'https://github.com/eupedromiguel/dr-roberto-nigro',
       liveUrl: 'https://consultorio-app-2156a.web.app/',
     },
     {
@@ -29,7 +28,6 @@ const Projects = ({ isDark }) => {
         'Landing page responsiva para a TechFlow Solutions, desenvolvida com HTML5, CSS3 (Sass), JavaScript e PHP.',
       image: techflow,
       technologies: ['CSS3 (Sass)','JavaScript (Vanilla)', 'Firebase', 'PHP com PDO', 'Vite'],
-      githubUrl: 'https://github.com/eupedromiguel/teste-frontend-developer',
       liveUrl: 'https://teste-ellos.web.app/',
     },
     {
@@ -129,6 +127,7 @@ const Projects = ({ isDark }) => {
 
                 {/* Botões de ação */}
                 <div className="flex gap-3 pt-4">
+                  {project.githubUrl && (
                   <a
                     href={project.githubUrl}
                     target="_blank"
@@ -144,6 +143,7 @@ const Projects = ({ isDark }) => {
                     </svg>
                     Repositório
                   </a>
+                  )}
                   <a
                     href={project.liveUrl}
                     target="_blank"

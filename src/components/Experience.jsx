@@ -180,78 +180,20 @@ const Experience = ({ isDark }) => {
         'Soft Skills : Documentação clara de código e APIs para facilitar colaboração, Debugging sistemático, análise de logs para resolução de problemas e estudo constante de novas tecnologias.',
 
       responsibilitiesTree: [
-        {
-          label: 'Linguagens',
-          type: 'folder',
-          children: [
-            { label: 'JavaScript (ES6+)', type: 'file' },
-          ],
-        },
-        {
-          label: 'Front-end',
-          type: 'folder',
-          children: [
-            { label: 'HTML5', type: 'file' },
-            { label: 'Tailwind CSS', type: 'file' },
-            { label: 'React.js', type: 'file' },
-            { label: 'Next.js', type: 'file' },
-          ],
-        },
-        {
-          label: 'Back-end',
-          type: 'folder',
-          children: [
-            { label: 'Node.js', type: 'file' },
-            { label: 'APIs REST', type: 'file' },
-          ],
-        },
-        {
-          label: 'Banco de Dados',
-          type: 'folder',
-          children: [
-            { label: 'PostgreSQL', type: 'file' },
-            { label: 'MySQL', type: 'file' },
-            { label: 'NoSQL (Firestore)', type: 'file' },
-          ],
-        },
-        {
-          label: 'Ferramentas',
-          type: 'folder',
-          children: [
-            { label: 'Git e GitHub', type: 'file' },
-            { label: 'VS Code', type: 'file' },
-            { label: 'Vite', type: 'file' },
-          ],
-        },
-        {
-          label: 'Arquitetura',
-          type: 'folder',
-          children: [
-            { label: 'MVC', type: 'file' },
-            { label: 'Clean Architecture', type: 'file' },
-            { label: 'Vite', type: 'file' },
-          ],
-        },
-        {
-          label: 'Deploy',
-          type: 'folder',
-          children: [
-            { label: 'Firebase', type: 'file' },
-            { label: 'Vercel', type: 'file' },
-            { label: 'Railway', type: 'file' },
-            { label: 'Heroku', type: 'file' },
-          ],
-        },
-        {
-          label: 'Conceitos',
-          type: 'folder',
-          children: [
-            { label: 'DevOps', type: 'file' },
-            { label: 'SEO', type: 'file' },
-            { label: 'Acessibilidade', type: 'file' },
-            { label: 'Docker', type: 'file' },
-          ],
-        },
+        { label: 'Banco de Dados', type: 'file' },
+        { label: 'Lógica de Programação', type: 'file' },
+        { label: 'Português Instrumental', type: 'file' },
+        { label: 'Segurança da Informação', type: 'file' },
+        { label: 'Ambiente de Desenvolvimento para Web', type: 'file' },
+        { label: 'Empreendedorismo', type: 'file' },
+        { label: 'Modelagem Matemática', type: 'file' },
+        { label: 'Programação - Coding Web', type: 'file' },
+        { label: 'Tecnologia e Linguagens de Banco de Dados', type: 'file' },
+        { label: 'Análise de Mercado: Tendência, Comportamento e Movimento', type: 'file' },
+        { label: 'Análise e Projeto de Software Orientado a Objetos', type: 'file' },
+        { label: 'Gestão de Times - Métodos Ágeis', type: 'file' },
+        { label: 'Organização Empresarial', type: 'file' },
+        { label: 'Programação - Coding Mobile', type: 'file' },
       ],
     },
   ];
@@ -365,7 +307,7 @@ const Experience = ({ isDark }) => {
                   <Tree
                     nodes={[
                       {
-                        label: 'Hard Skills',
+                        label: 'Grade Curricular',
                         type: 'folder',
                         children: exp.responsibilitiesTree,
                       },

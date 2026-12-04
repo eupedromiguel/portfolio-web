@@ -47,13 +47,13 @@ const About = ({ isDark }) => {
 
             <div className="space-y-4 opacity-80 leading-relaxed text-sm md:text-base">
               <p>
-                Sou profissional de TI com atuação em suporte técnico, infraestrutura e redes, em transição direcionada para a segurança da informação. Experiência como consultor de TI Júnior, onde dou suporte a usuários e endpoints, apoio na administração e implementação de redes e faço diagnóstico e manutenção de equipamentos, com participação pontual em análise de malware e resposta a incidentes.
-              </p>
-              <p>
-                Antes da tecnologia, atuei por 10 anos como produtor musical. Trabalhando com artistas, produtores e gestores, desenvolvi disciplina, atenção aos detalhes e capacidade de atuar sob pressão em projetos complexos. Levo essa mesma postura para o trabalho técnico: organização, documentação clara e responsabilidade com o que é entregue.
-              </p>
-              <p>
-                Sou técnico em Análise e Desenvolvimento de Sistemas e curso Segurança da Informação e Defesa Cibernética na Faculdade INFNET. Tenho as certificações Google Cybersecurity Certificate e ISO/IEC 27001:2022 Information Security Associate, além de cursos da Cisco em redes e segurança, e mantenho estudos práticos em laboratórios e em plataformas como TryHackMe e Hack The Box.
+                Profissional de TI em transição para a segurança da informação, com experiência prática em suporte técnico, redes e infraestrutura e estudos contínuos em cibersegurança. Como estagiário em suporte e infraestrutura, atendi mais de 40 empresas clientes: suporte a usuários e endpoints, administração de redes, gestão de ativos alinhada à ISO/IEC 27001 e participação pontual em análise de malware e resposta a incidentes. Também, atuei no suporte a 14 unidades hospitalares de alta disponibilidade, com Active Directory e GPOs, antivírus Bitdefender, backup com Acronis, VPNs, roteadores MikroTik, Ubiquiti UniFi e monitoramento de links com Grafana.
+
+                Curso Segurança da Informação e Defesa Cibernética na Faculdade INFNET (previsão de conclusão em 2028) e sou técnico em Análise e Desenvolvimento de Sistemas. Tenho as certificações Google Cybersecurity Certificate e ISO/IEC 27001:2022 Information Security Associate, além de cursos da Cisco Networking Academy em redes e segurança.
+
+                Documento meus laboratórios no GitHub: setup automatizado de estação forense em Linux, análise estática de ransomware e captura de tráfego em nuvem com Packet Mirroring no Google Cloud. Também pratico no TryHackMe, no Hack The Box e em competições CTF.
+
+                Antes da tecnologia, fui produtor musical por 10 anos. Essa trajetória me deu disciplina, organização e capacidade de entregar sob pressão, e levo essa postura para o trabalho técnico, com documentação clara e responsabilidade pelo que entrego.
               </p>
               <p>
                 Busco oportunidades em operações de TI, redes, infraestrutura ou desenvolvimento seguro.
@@ -73,8 +73,8 @@ const About = ({ isDark }) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`px-3 md:px-4 py-2 md:py-3 rounded-full border transition-all flex items-center gap-2 text-sm md:text-base ${isDark
-                      ? 'border-white/30 hover:bg-white/10'
-                      : 'border-black/30 hover:bg-black/10'
+                    ? 'border-white/30 hover:bg-white/10'
+                    : 'border-black/30 hover:bg-black/10'
                     }`}
                 >
                   <svg className="w-4 h-4 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -88,8 +88,8 @@ const About = ({ isDark }) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`px-3 md:px-4 py-2 md:py-3 rounded-full border transition-all flex items-center gap-2 text-sm md:text-base ${isDark
-                      ? 'border-white/30 hover:bg-white/10'
-                      : 'border-black/30 hover:bg-black/10'
+                    ? 'border-white/30 hover:bg-white/10'
+                    : 'border-black/30 hover:bg-black/10'
                     }`}
                 >
                   <svg className="w-4 h-4 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -103,8 +103,8 @@ const About = ({ isDark }) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`px-3 md:px-4 py-2 md:py-3 rounded-full border transition-all flex items-center gap-2 text-sm md:text-base ${isDark
-                      ? 'border-white/30 hover:bg-white/10'
-                      : 'border-black/30 hover:bg-black/10'
+                    ? 'border-white/30 hover:bg-white/10'
+                    : 'border-black/30 hover:bg-black/10'
                     }`}
                 >
                   <svg className="w-4 h-4 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24">
