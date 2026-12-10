@@ -19,8 +19,8 @@ const Projects = ({ isDark }) => {
         'Desenvolvido como parte do meu processo de consolidação em front-end moderno, utilizando React, Vite e Tailwind CSS. A interface foi pensada para oferecer uma experiência clara e objetiva, com atenção a responsividade, consistência visual e boas práticas de UI.',
       image: portfolio,
       technologies: ['Tailwind CSS', 'Vercel', 'React.js', 'Node.js', 'Vite'],
-      githubUrl: 'https://github.com/eupedromiguel/portfolio',
-      liveUrl: 'https://pedromiguel.vercel.app/',
+      githubUrl: 'https://github.com/eupedromiguel/portfolio-web',
+      liveUrl: 'https://pedroataides.vercel.app/',
     },
     {
       title: 'TechFlow - Teste para vaga Front End',
@@ -33,7 +33,7 @@ const Projects = ({ isDark }) => {
     {
       title: 'artistFy',
       description:
-        'Aplicação Web para pesquisar dados de artistas no Spotify, visualização de faixas e albúns, além da geração e exportação de relatórios em Excel e PDF, utilizando dados públicos da Spotify Web API',
+        'Aplicação Web para pesquisar dados de artistas no Spotify, visualização de faixas e álbuns, além da geração e exportação de relatórios em Excel e PDF, utilizando dados públicos da Spotify Web API',
       image: artistFyImg,
       technologies: ['Tailwind CSS', 'Vercel', 'React.js', 'Node.js', 'Vite', 'Express'],
       githubUrl: 'https://github.com/eupedromiguel/artistfy-app',

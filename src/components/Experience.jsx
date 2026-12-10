@@ -174,7 +174,7 @@ const Experience = ({ isDark }) => {
 
       company2: 'Concluído',
       role2: 'Técnico em Análise e Desenvolvimento de Sistemas',
-      period2: 'UNICORP - Faculdades, desde julho de 2025',
+      period2: 'UNICORP - Faculdades, 07/2025 - 03/2026',
       current2: false,
       description2:
         'Soft Skills : Documentação clara de código e APIs para facilitar colaboração, Debugging sistemático, análise de logs para resolução de problemas e estudo constante de novas tecnologias.',
