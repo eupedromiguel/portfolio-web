@@ -1,7 +1,6 @@
 import clinicaImg from '../imgs/clinica-img.png';
 import artistFyImg from '../imgs/artistFy-img.jpg';
 import portfolio from '../imgs/portfolio-img.jpg';
-import techflow from '../imgs/techflow.png';
 
 const Projects = ({ isDark }) => {
   const projects = [
@@ -21,14 +20,6 @@ const Projects = ({ isDark }) => {
       technologies: ['Tailwind CSS', 'Vercel', 'React.js', 'Node.js', 'Vite'],
       githubUrl: 'https://github.com/eupedromiguel/portfolio-web',
       liveUrl: 'https://pedroataides.vercel.app/',
-    },
-    {
-      title: 'TechFlow - Teste para vaga Front End',
-      description:
-        'Landing page responsiva para a TechFlow Solutions, desenvolvida com HTML5, CSS3 (Sass), JavaScript e PHP.',
-      image: techflow,
-      technologies: ['CSS3 (Sass)','JavaScript (Vanilla)', 'Firebase', 'PHP com PDO', 'Vite'],
-      liveUrl: 'https://teste-ellos.web.app/',
     },
     {
       title: 'artistFy',
@@ -51,7 +42,7 @@ const Projects = ({ isDark }) => {
         </div>
 
         {/* Grid de projetos */}
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid gap-8">
           {projects.map((project, index) => (
             <div
               key={index}
@@ -59,7 +50,7 @@ const Projects = ({ isDark }) => {
                 isDark
                   ? 'bg-white/5 hover:bg-white/10 border border-white/10'
                   : 'bg-black/5 hover:bg-black/10 border border-black/10'
-              } ${index === 0 || index === 3 ? 'md:col-span-2' : ''}`}
+              }`}
             >
               {/* Imagem do projeto */}
               <div className="aspect-video bg-gradient-to-br from-purple-500/20 to-blue-500/20 relative overflow-hidden">

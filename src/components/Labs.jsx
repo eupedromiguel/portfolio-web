@@ -33,6 +33,13 @@ const accents = {
     prompt: 'text-sky-400',
     check: 'text-sky-500',
   },
+  amber: {
+    badgeDark: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+    badgeLight: 'bg-amber-500/15 text-amber-700 border-amber-500/30',
+    glow: 'from-amber-500/20',
+    prompt: 'text-amber-400',
+    check: 'text-amber-500',
+  },
 };
 
 const Labs = ({ isDark }) => {
@@ -113,6 +120,32 @@ const Labs = ({ isDark }) => {
       ],
       technologies: ['Google Cloud', 'Compute Engine', 'VPC', 'Load Balancer', 'tcpdump', 'Wireshark'],
       githubUrl: 'https://github.com/eupedromiguel/lab-gcp-packet-mirroring',
+    },
+    {
+      number: '04',
+      category: 'Redes & Hardening',
+      accent: 'amber',
+      title: 'Empresa Insegura vs Empresa Blindada',
+      description:
+        'Laboratório de ataque e defesa em uma rede corporativa segmentada no Cisco Packet Tracer. Montei a rede propositalmente insegura, explorei quatro falhas (Telnet, visitante acessando o Financeiro, rogue DHCP e dispositivo intruso), apliquei hardening nas camadas 2 e 3 e repeti os ataques para provar que todos foram mitigados.',
+      terminal: {
+        host: 'admin@R1',
+        lines: [
+          { cmd: 'telnet 192.168.10.1' },
+          { out: '% Connection closed by foreign host' },
+          { cmd: 'ssh -l admin 192.168.10.1' },
+          { out: 'ACESSO RESTRITO - atividades monitoradas' },
+          { cmd: 'show logging | include PSECURE' },
+          { out: '%PORT_SECURITY-2-PSECURE_VIOLATION on Fa0/2' },
+        ],
+      },
+      highlights: [
+        'SSH v2, enable secret e bloqueio de força bruta',
+        'ACL isolando visitantes, DHCP Snooping e Port Security',
+        'Eventos centralizados no Syslog com horário via NTP',
+      ],
+      technologies: ['Cisco Packet Tracer', 'VLANs', 'ACLs', 'DHCP Snooping', 'Port Security', 'Syslog'],
+      githubUrl: 'https://github.com/eupedromiguel/empresa-insegura-vs-empresa-blindada',
     },
   ];
 
