@@ -2,6 +2,12 @@ import { useState, useEffect } from 'react';
 import bgLion from '../imgs/BG_lion.png';
 import googleCyberBadge from '../imgs/google-cybersecurity-badge.png';
 import ciscoCcstBadge from '../imgs/cisco-ccst-cybersecurity-badge.png';
+import tryhackmeLogo from '../imgs/tryhackme-logo.png';
+import ciscoLogo from '../imgs/cisco-logo.png';
+import ifrsLogo from '../imgs/ifrs-logo.png';
+import skillfrontLogo from '../imgs/skillfront-logo.png';
+import fenixLogo from '../imgs/fenix-logo.png';
+import coddyLogo from '../imgs/coddy-logo.png';
 
 // Ícones por categoria (usados no lugar da foto do certificado, que contém dados pessoais)
 const categoryIcons = {
@@ -99,6 +105,7 @@ const Certificates = ({ isDark }) => {
       title: 'ISO/IEC 27001:2022 Information Security Associate™',
       issuer: 'SkillFront',
       issuerShort: 'SkillFront',
+      badge: skillfrontLogo,
       category: 'security',
       date: '31/07/2026',
       credentialUrl: 'https://www.skillfront.com/certifications/SkillFront-SFE016ff95bc3adc-87498252100935.pdf',
@@ -119,8 +126,19 @@ const Certificates = ({ isDark }) => {
       issuer: 'TryHackMe',
       issuerShort: 'TryHackMe',
       category: 'security',
+      badge: tryhackmeLogo,
       date: '',
       credentialUrl: 'https://tryhackme.com/certificate/THM-NOFDJFPPN6',
+    },
+    {
+      id: 12,
+      title: 'SQLite',
+      issuer: 'Coddy',
+      issuerShort: 'Coddy',
+      category: 'dev',
+      badge: coddyLogo,
+      date: '',
+      credentialUrl: 'https://coddy.tech/certifications/bDMfsQ-sqlite-oRigJZ',
     },
     {
       id: 9,
@@ -128,17 +146,18 @@ const Certificates = ({ isDark }) => {
       issuer: 'Cisco',
       issuerShort: 'Cisco',
       category: 'network',
+      badge: ciscoLogo,
       date: '',
       credentialUrl: '#',
       courses: [
-        'Networking Basics',
-        'Hardware Basics',
-        'Operating Systems Basics',
-        'Networking Devices and Initial Configuration',
-        'Network Addressing and Basic Troubleshooting',
-        'Introduction to Cybersecurity',
-        'Network Support and Security',
-        'Endpoint Security',
+        { name: 'Networking Basics', url: 'https://www.credly.com/badges/983043a1-5f1b-4dc4-99d5-091626cdc3b9/public_url' },
+        { name: 'Computer Hardware Basics', url: 'https://www.credly.com/badges/67546192-7d0c-4195-85c2-20d7f3d06a23/public_url' },
+        { name: 'Operating Systems Basics', url: 'https://www.credly.com/badges/ad39c7bf-7dd3-4722-9a19-8417afd54e3d/public_url' },
+        { name: 'Networking Devices and Initial Configuration', url: 'https://www.credly.com/badges/bcb93788-52f8-45f9-ae77-e80b84b7cb22/public_url' },
+        { name: 'Network Addressing and Basic Troubleshooting', url: 'https://www.credly.com/badges/56cfda14-cc98-44c9-aca8-119c2eb68fac/public_url' },
+        { name: 'Introduction to Cybersecurity', url: 'https://www.credly.com/badges/1968ff09-55a0-4387-b9d2-8d948c3b6957/public_url' },
+        { name: 'Network Support and Security', url: 'https://www.credly.com/badges/bf50989c-b137-43f8-bcea-3181e212e2bd/public_url' },
+        { name: 'Endpoint Security' },
       ],
     },
     {
@@ -146,6 +165,7 @@ const Certificates = ({ isDark }) => {
       title: 'Programador Web',
       issuer: 'Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul',
       issuerShort: 'IFRS',
+      badge: ifrsLogo,
       category: 'dev',
       date: '10/07/2025',
       credentialUrl: '#',
@@ -155,6 +175,7 @@ const Certificates = ({ isDark }) => {
       title: 'Estrutura de Dados',
       issuer: 'Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul',
       issuerShort: 'IFRS',
+      badge: ifrsLogo,
       category: 'dev',
       date: '05/03/2025',
       credentialUrl: '#',
@@ -164,6 +185,7 @@ const Certificates = ({ isDark }) => {
       title: 'Crimes Cibernéticos, Direito Autoral',
       issuer: 'Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul',
       issuerShort: 'IFRS',
+      badge: ifrsLogo,
       category: 'law',
       date: '07/01/2025',
       credentialUrl: '#',
@@ -173,6 +195,7 @@ const Certificates = ({ isDark }) => {
       title: 'Assistente Administrativo',
       issuer: 'Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul',
       issuerShort: 'IFRS',
+      badge: ifrsLogo,
       category: 'admin',
       date: '22/05/2025',
       credentialUrl: '#',
@@ -182,6 +205,7 @@ const Certificates = ({ isDark }) => {
       title: 'Analista de Suporte Técnico',
       issuer: 'Fênix Cursos',
       issuerShort: 'Fênix Cursos',
+      badge: fenixLogo,
       category: 'support',
       date: '13/10/2012',
       credentialUrl: '#',
@@ -191,6 +215,7 @@ const Certificates = ({ isDark }) => {
       title: 'Manutenção em Notebooks',
       issuer: 'Fênix Cursos',
       issuerShort: 'Fênix Cursos',
+      badge: fenixLogo,
       category: 'support',
       date: '02/05/2014',
       credentialUrl: '#',
@@ -280,16 +305,30 @@ const Certificates = ({ isDark }) => {
 
             {selectedCertificate.courses && (
               <ul className="grid sm:grid-cols-2 gap-2 pt-2">
-                {selectedCertificate.courses.map((course) => (
-                  <li
-                    key={course}
-                    className={`text-sm px-3 py-2 rounded-lg ${
-                      isDark ? 'bg-white/5 border border-white/10' : 'bg-black/5 border border-black/10'
-                    }`}
-                  >
-                    {course}
-                  </li>
-                ))}
+                {selectedCertificate.courses.map((course) => {
+                  const base = `text-sm px-3 py-2 rounded-lg flex items-center justify-between gap-2 ${
+                    isDark ? 'bg-white/5 border border-white/10' : 'bg-black/5 border border-black/10'
+                  }`;
+                  return (
+                    <li key={course.name}>
+                      {course.url ? (
+                        <a
+                          href={course.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={`${base} h-full transition-all hover:border-blue-500/60 hover:bg-blue-500/10`}
+                        >
+                          <span>{course.name}</span>
+                          <svg className="w-4 h-4 shrink-0 opacity-60" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M14 4h6v6m0-6L10 14M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5" />
+                          </svg>
+                        </a>
+                      ) : (
+                        <div className={`${base} h-full`}>{course.name}</div>
+                      )}
+                    </li>
+                  );
+                })}
               </ul>
             )}
 
