@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import bgLion from '../imgs/BG_lion.png';
 import googleCyberBadge from '../imgs/google-cybersecurity-badge.png';
+import ciscoCcstBadge from '../imgs/cisco-ccst-cybersecurity-badge.png';
 
 // Ícones por categoria (usados no lugar da foto do certificado, que contém dados pessoais)
 const categoryIcons = {
@@ -38,7 +39,9 @@ const CertificateCover = ({ cert, size = 'sm' }) => {
         <img
           src={cert.badge}
           alt={`Badge ${cert.title}`}
-          className={size === 'lg' ? 'h-48 object-contain' : 'h-32 object-contain'}
+          className={`object-contain ${size === 'lg' ? 'h-48' : 'h-32'} ${
+            cert.badgeOnLight ? 'bg-white rounded-2xl p-3 shadow-lg' : ''
+          }`}
         />
       ) : (
         <>
@@ -80,13 +83,25 @@ const Certificates = ({ isDark }) => {
 
   const certificates = [
     {
+      id: 10,
+      title: 'Cisco Certified Support Technician (CCST) Cybersecurity',
+      issuer: 'Cisco',
+      issuerShort: 'Cisco',
+      category: 'security',
+      badge: ciscoCcstBadge,
+      badgeOnLight: true, // PNG com letras pretas em fundo transparente
+      date: '',
+      credentialUrl:
+        'https://www.certiport.com/portal/Pages/PrintTranscriptInfo.aspx?action=Cert&id=515&cvid=uSGGuqIfec1X4Hz156bHXg==',
+    },
+    {
       id: 1,
       title: 'ISO/IEC 27001:2022 Information Security Associate™',
       issuer: 'SkillFront',
       issuerShort: 'SkillFront',
       category: 'security',
       date: '31/07/2026',
-      credentialUrl: '#',
+      credentialUrl: 'https://www.skillfront.com/certifications/SkillFront-SFE016ff95bc3adc-87498252100935.pdf',
     },
     {
       id: 2,
@@ -96,7 +111,16 @@ const Certificates = ({ isDark }) => {
       category: 'security',
       badge: googleCyberBadge,
       date: '',
-      credentialUrl: '#',
+      credentialUrl: 'https://www.credly.com/badges/500b659e-9d0d-4973-824f-fbc44021540c/public_url',
+    },
+    {
+      id: 11,
+      title: 'Cyber Security 101',
+      issuer: 'TryHackMe',
+      issuerShort: 'TryHackMe',
+      category: 'security',
+      date: '',
+      credentialUrl: 'https://tryhackme.com/certificate/THM-NOFDJFPPN6',
     },
     {
       id: 9,
@@ -270,6 +294,16 @@ const Certificates = ({ isDark }) => {
             )}
 
             <div className="flex gap-3 pt-3">
+              {selectedCertificate.credentialUrl && selectedCertificate.credentialUrl !== '#' && (
+                <a
+                  href={selectedCertificate.credentialUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-5 py-2 rounded-full text-sm font-medium text-white bg-gradient-to-r from-blue-500 to-purple-500 hover:opacity-90 transition-all"
+                >
+                  Verificar credencial
+                </a>
+              )}
               <button
                 onClick={() => setSelectedCertificate(null)}
                 className={`px-5 py-2 rounded-full border text-sm transition-all ${
